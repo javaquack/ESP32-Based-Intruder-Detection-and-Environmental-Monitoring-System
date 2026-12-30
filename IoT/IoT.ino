@@ -1,5 +1,5 @@
 
-#define BLYNK_TEMPLATE_ID "TMPL3qyCcMYmn"
+#define BLYNK_TEMPLATE_ID "temp id"
 #define BLYNK_TEMPLATE_NAME "IoT project"
 #define BLYNK_AUTH_TOKEN "auth token"
 
