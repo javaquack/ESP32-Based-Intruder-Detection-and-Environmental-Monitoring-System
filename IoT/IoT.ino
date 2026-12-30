@@ -1,7 +1,7 @@
 
 #define BLYNK_TEMPLATE_ID "TMPL3qyCcMYmn"
 #define BLYNK_TEMPLATE_NAME "IoT project"
-#define BLYNK_AUTH_TOKEN "1tNd40spDqT4F4z0FpLcLerIm0BzbQOO"
+#define BLYNK_AUTH_TOKEN "auth token"
 
 #define BLYNK_PRINT Serial
 
@@ -12,8 +12,8 @@
 #include <DHT.h>
 
 // WiFi credentials
-char ssid[] = "Marvel";
-char pass[] = "potato@000";
+char ssid[] = "wifi id";
+char pass[] = "password";
 
 // LCD
 LiquidCrystal_I2C lcd(0x27, 16, 2);
